@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.flex-container{
+   display: flex;
+    gap: 20px;
+    padding: 20px;
+    background-color: rgb(13, 81, 206);
+    border: solid black;
+    
+}
+
+.flex-item{
+    background-color: white;
+    border: solid black;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 40px;
+    width: 10%;
+}
+
+
+.flex-space-around /* mismo espaciado entre items y bordes*/
+{
+    justify-content: space-around;
+}
+
+.flex-space-between /* mismo espaciado entre items, pero no con los bordes*/
+{
+    justify-content: space-between;
+}
+
+.flex-space-evenly /* mismo espaciado entre items y bordes*/
+{
+    justify-content: space-evenly;
+}
+
+.column-container 
+{
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    
+}

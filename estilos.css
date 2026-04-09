@@ -1,0 +1,180 @@
+/* --- Estilos Generales --- */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    color: #FFFFFF;
+}
+
+/* --- Fondo Difuminado de Franco --- */
+.fondo-difuminado {
+    background-image: url(https://makerworld.bblmw.com/makerworld/model/US8c46e1b0978c11/design/2024-01-17_0a2c38ccef1.jpg); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* La imagen se queda quieta al hacer scroll */
+    
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    
+    /* El efecto de desenfoque */
+    filter: blur(0px) brightness(0.6); /* Agregamos brillo bajo para que el texto resalte */
+}
+
+/* --- Contenedor --- */
+.contenido-pagina {
+    position: relative;
+    z-index: 1;
+    padding: 40px 20px;
+    max-width: 100%;
+    margin: 0 auto;
+    background: rgba(0, 0, 0, 0.7); /* Un azul muy oscuro traslúcido tipo Williams */
+    min-height: 100vh;
+}
+
+/* --- Títulos --- */
+h1 {
+    font-size: 3rem;
+    color: #00A3E0; /* El celeste característico de Williams */
+    text-align: center;
+    border-bottom: 3px solid rgb(59, 59, 59)
+    
+}
+
+h2 {
+    color: #000000; /* Azul real */
+    background: rgb(59, 59, 59);
+    display: inline-block;
+    padding: 5px 15px;
+    transform: skewX(-15deg); /* Efecto inclinado de velocidad */
+    text-align: center;
+    border: solid rgb(255, 0, 0)
+
+}
+
+/* --- Palabras en NEGRITA --- */
+strong {
+    font-weight: 900; /* El máximo de negrita */
+    color: #00A3E0;    /* El celeste de Williams para que resalte más */
+    
+}
+
+/* --- Menú de Navegación --- */
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    font-size: 25px
+}
+
+nav a {
+    color: rgb(59, 59, 59);
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+
+nav a:hover {
+    color: rgb(255, 0, 0)
+}
+
+#actualidad #historia article {
+    border-left: 5px solid #00A3E0; /* El celeste Williams/Argentina */
+    padding-left: 15px;
+    background: rgba(255, 255, 255, 0.05); /* Un brillo muy sutil */
+    margin-top: 30px;}
+
+   .contenido-pagina {
+    position: relative;
+    z-index: 10; }
+
+    span {
+        color: rgb(230, 131, 184);
+    }
+    .li{
+        border: solid 5px
+        color( rgb(255, 255, 255) green blue);
+    }
+    /* --- Estilos de la Tabla --- */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Para que los bordes no sean dobles */
+    margin: 25px 0;
+    font-size: 1.1em;
+    background-color: rgba(255, 255, 255, 0.05); /* Fondo traslúcido */
+    border-radius: 10px;
+    overflow: hidden; /* Para que las esquinas redondeadas funcionen */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+thead tr {
+    background-color: #ff0000; /* Azul Alpine */
+    color: #000000;
+    text-align: left;
+    font-weight: bold;
+}
+
+th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+tbody tr:nth-of-type(even) {
+    background-color: rgba(255, 255, 255, 0.03); /* Color alternado para las filas */
+}
+
+tbody tr:last-of-type {
+    border-bottom: 3px solid #ff66b2; /* Borde rosa Alpine para resaltar el hoy */
+    background-color: rgba(0, 90, 255, 0.2); /* Resalta la fila actual */
+}
+
+tbody tr:hover {
+    background-color: rgba(0, 163, 224, 0.3); /* Resalte al pasar el mouse */
+    transition: 0.1s;
+}
+.imagen
+{width: 600px;
+height: auto;}
+
+/* Cuando el usuario hace clic en el input o el select */
+.campo input:focus, 
+.campo select:focus {
+    outline: none; /* Quitamos el borde feo que trae el navegador por defecto */
+    border: 2px solid #ff0000; /* Celeste brillante */
+    background-color: #ffffff; /* Un fondo muy clarito para resaltar */
+    box-shadow: 0 0 10px rgb(88, 0, 0); /* Un resplandor (glow) azul */
+    
+}
+.boton-enviar:focus {
+    outline: 3px solid #ff0000; /* Borde rosa Alpine */
+    outline-offset: 4px; /* Separa un poco el borde del botón */
+}
+
+/* Este comando busca el texto de ayuda de todos los inputs */
+input::placeholder {
+    color: #6e6e6e; 
+    font-style: italic; /* Lo ponemos en cursiva para que se note que es una ayuda */
+    opacity: 0.9; /* Lo hacemos un poquito transparente */
+}
+
+/* Agregamos algo ANTES del título H1 */
+h1::before {
+    content: "🏁 "; /* El espacio después del emoji es para que no quede pegado */
+    font-size: 0.8em; /* Un poquito más chico que el título */
+}
+
+/* Agregamos algo DESPUÉS de los títulos H2 */
+h2::after {
+    content: " 🏎️"; /* Un auto de carreras al final */
+    opacity: 0.8;
+}
+
+
+
+
