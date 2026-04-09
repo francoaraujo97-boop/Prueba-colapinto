@@ -1,4 +1,4 @@
-/* --- Estilos Generales --- */
+/*  Estilos Generales  */
 body, html {
     margin: 0;
     padding: 0;
@@ -7,7 +7,7 @@ body, html {
     color: #FFFFFF;
 }
 
-/* --- Fondo Difuminado de Franco --- */
+/* Fondo Difuminado de Franco */
 .fondo-difuminado {
     background-image: url(https://makerworld.bblmw.com/makerworld/model/US8c46e1b0978c11/design/2024-01-17_0a2c38ccef1.jpg); 
     background-size: cover;
@@ -25,7 +25,7 @@ body, html {
     filter: blur(0px) brightness(0.6); /* Agregamos brillo bajo para que el texto resalte */
 }
 
-/* --- Contenedor --- */
+/* Contenedor  */
 .contenido-pagina {
     position: relative;
     z-index: 1;
@@ -36,7 +36,7 @@ body, html {
     min-height: 100vh;
 }
 
-/* --- Títulos --- */
+/* Títulos */
 h1 {
     font-size: 3rem;
     color: #00A3E0; /* El celeste característico de Williams */
@@ -56,14 +56,14 @@ h2 {
 
 }
 
-/* --- Palabras en NEGRITA --- */
+/* Palabras en NEGRITA */
 strong {
     font-weight: 900; /* El máximo de negrita */
     color: #00A3E0;    /* El celeste de Williams para que resalte más */
     
 }
 
-/* --- Menú de Navegación --- */
+/* Menú de Navegación */
 nav ul {
     list-style: none;
     padding: 0;
@@ -85,9 +85,9 @@ nav a:hover {
 }
 
 #actualidad #historia article {
-    border-left: 5px solid #00A3E0; /* El celeste Williams/Argentina */
+    border-left: 5px solid #00A3E0; 
     padding-left: 15px;
-    background: rgba(255, 255, 255, 0.05); /* Un brillo muy sutil */
+    background: rgba(255, 255, 255, 0.05); 
     margin-top: 30px;}
 
    .contenido-pagina {
@@ -101,7 +101,7 @@ nav a:hover {
         border: solid 5px
         color( rgb(255, 255, 255) green blue);
     }
-    /* --- Estilos de la Tabla --- */
+    /* Estilos de la Tabla */
 table {
     width: 100%;
     border-collapse: collapse; /* Para que los bordes no sean dobles */
@@ -130,7 +130,7 @@ tbody tr:nth-of-type(even) {
 }
 
 tbody tr:last-of-type {
-    border-bottom: 3px solid #ff66b2; /* Borde rosa Alpine para resaltar el hoy */
+    border-bottom: 3px solid #ff66b2; 
     background-color: rgba(0, 90, 255, 0.2); /* Resalta la fila actual */
 }
 
@@ -145,7 +145,7 @@ height: auto;}
 /* Cuando el usuario hace clic en el input o el select */
 .campo input:focus, 
 .campo select:focus {
-    outline: none; /* Quitamos el borde feo que trae el navegador por defecto */
+    outline: none; 
     border: 2px solid #ff0000; /* Celeste brillante */
     background-color: #ffffff; /* Un fondo muy clarito para resaltar */
     box-shadow: 0 0 10px rgb(88, 0, 0); /* Un resplandor (glow) azul */
